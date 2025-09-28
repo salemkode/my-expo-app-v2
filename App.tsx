@@ -19,6 +19,10 @@ export default function App() {
 					{/* Reanimated view do not support tailwind css */}
 					<Text className="text-blue-500 text-center">Hello</Text>
 				</Animated.View>
+				<Animated.View className="bg-red-500 p-4" style={[]}>
+					{/* Reanimated view do not support tailwind css */}
+					<Text className="text-blue-500 text-center">Hello</Text>
+				</Animated.View>
 			</View>
 		</>
 	);
